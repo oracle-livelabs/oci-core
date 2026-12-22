@@ -49,12 +49,13 @@ An Oracle Cloud Infrastructure VM compute instance runs on the same hardware as 
 
     ![Change Shape of the instance](images/create-compute4.png)
 
-5. Select *AMD Rome E4 Flex*, then select **1** as number of OCPUs, and **16 GB** as the amount of memory, and click **Select Shape**.
+5. Select **AMD** Series and the **VM.Standard.E4.Flex** image.  Click the arrow of the image to display the details.
 
     ![Select AMD E4 Flex shape](images/create-compute-shapes.png)
 
-    
-    ![Select 1 OCPU and 16GB of memory](images/create-compute-shapes-1.png)
+6. Keep the default **Static configuration**, then select **1** as number of OCPUs, and **16 GB** as the amount of memory, and click **Select Shape**.
+
+    ![Select 1 OCPU and 16GB of memory](images/create-compute-shapes-1.1.png)
 
 7. Click on **Next**. The Security section does not need any changes. Click **Next** again. In the Networking section, most of the defaults are perfect for our purposes. However, you will need to scroll down and select the **Assign a public IPv4 address** option.
  
@@ -68,10 +69,10 @@ An Oracle Cloud Infrastructure VM compute instance runs on the same hardware as 
 
     Launching an instance is simple and intuitive with few options to select. The provisioning of the compute instance will complete in less than a minute, and the instance state will change from *PROVISIONING* to *RUNNING*.
 
-9. Once the instance state changes to *RUNNING*, you can SSH to the Public IP address of the instance. The Public IP address is noted under *Security* on the Instance information page. 
+9. Once the instance state changes to *RUNNING*, you can SSH to the Public IP address of the instance. The Public IP address is noted under the *Details* section on the Instance information page.
 
-    
-    ![Copy the Public IP address](images/public-ip.png " ")
+
+    ![Copy the Public IP address](images/public-ip-1.png " ")
 
 ## Task 2: Connect to the Instance 
 
