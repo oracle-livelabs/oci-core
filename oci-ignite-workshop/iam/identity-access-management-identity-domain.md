@@ -50,13 +50,13 @@ A compartment is a collection of cloud assets, like compute instances, load bala
 1. Click **Create Compartment**.
 
 
-   ![Create a compartment](images/create-compartment3.png)
+   ![Create a compartment](images/create-compartment3-1.png)
 
-1. Name the compartment **Sandbox** and provide a short description. Be sure your root compartment is shown as the parent compartment. Press the blue **Create Compartment** button when ready.
+2. Name the compartment **Sandbox** and provide a short description. Be sure your root compartment is shown as the parent compartment. Press the blue **Create Compartment** button when ready.
 
-   ![Create compartment](images/compartment-details2.png)
+   ![Create compartment](images/compartment-details2-1.png)
 
-1. You have just created a compartment for all of your work in this *Workshop*.
+3. You have just created a compartment for all of your work in this *Workshop*.
 
 ##  Task 2: Manage Users, Groups, and Policies to Control Access
 
