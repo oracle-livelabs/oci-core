@@ -58,17 +58,17 @@ To create a VCN on Oracle Cloud Infrastructure:
 
     Your screen should look similar to the following:
 
-    ![Create a VCN Configuration|Foobar](images/vcn-configuration.png " ")
-    ![Subnet configuration|](images/wizard-2.png " ")
+    ![Create a VCN Configuration|Foobar](images/vcn-configuration-1.png " ")
+    ![Subnet configuration|](images/wizard-2-1.png " ")
 
      Click the **Next** button at the bottom of the screen.
 
 4. Review your settings to be sure they are correct. Click the **Create** button to create the VCN. 
-    ![Review CV Configuration](images/review-vcn.png " ")
+    ![Review CV Configuration](images/review-vcn-1.png " ")
 
 5. It will take a moment to create the VCN and a progress screen will keep you apprised of the workflow.
 
-    ![Workflow](images/workflow.png " ")
+    ![Workflow](images/workflow-1.png " ")
 
 6. Once you see that the creation is complete (see previous screenshot), click the **View VCN** button.
  </if>

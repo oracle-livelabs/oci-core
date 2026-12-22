@@ -41,16 +41,17 @@ Your **<font color="red">Oracle Cloud Account</font>** - During this workshop we
 2. Select the compartment that you want to create your bucket in. 
  
   Click **Create Bucket**.
-  ![Click Create Bucket](images/create-bucket.png " ")
+  ![Click Create Bucket](images/create-bucket-1.png " ")
 
 3. Fill out the dialog box:
 
-    - Bucket Name: Provide a name
+    - Bucket Name: Provide a name, for example Sandbox-BK
+    - Leave the *Bucket Namespace* empty
     - Default Storage Tier: Standard
 
   Click **Create**.
 
-  ![Fill the Details](images/bucket-details.png " ")
+  ![Fill the Details](images/bucket-details-1.png " ")
 
 
 ## Task 2: Upload Object and Create Pre-Authenticated Link
@@ -59,18 +60,18 @@ Your **<font color="red">Oracle Cloud Account</font>** - During this workshop we
 
 2. Switch to OCI window and click the Bucket Name.
 
-  ![Select your bucket](images/buckets.png " ")
+  ![Select your bucket](images/buckets-1.png " ")
 
 3. Bucket detail window should be visible. Click **Upload**.
 
-  ![Click on Upload](images/upload.png " ")
+  ![Click on Upload](images/upload-1.png " ")
 
-4. Click **select files** and select the .txt file you created at the first step.  Click **Upload** in the Dialog box, then click **Close**.
-  ![Upload the sample file](images/upload-sample-file.png)
+4. Click **Drop a file or select one** and select the .txt file you created at the first step.  Click **Next**, then **Upload Objects** in the Dialog box, then click **Close**.
+  ![Upload the sample file](images/upload-sample-file-1.png)
 
-5. File should be visible under Objects. Click Action icon and click **Create Pre-Authenticated Request**. This will create a web link that can be used to access the object without requiring any additional authentication.
+5. Click on "Objects" to visualize the bucket content. Click the Action icon and click **Create Pre-Authenticated Request**. This will create a web link that can be used to access the object without requiring any additional authentication.
 
-  ![Create a Pre-Authenticated Link](images/create-par.png " ")
+  ![Create a Pre-Authenticated Link](images/create-par-1.png " ")
 
 6. Fill out the dialog box:
 
@@ -81,13 +82,13 @@ Your **<font color="red">Oracle Cloud Account</font>** - During this workshop we
 
 7. Click **Create Pre-Authenticated Request**.
 
-  ![Fill the PAR details](images/par-details.png " ")
+  ![Fill the PAR details](images/par-details-1.png " ")
 
 8. Click **Copy** to copy the link.
 
     >**Note:** The link must be copied and saved once the window is closed. The link cannot be retrieved again.
   
-    ![Copy the link](images/copy-par.png " ")
+    ![Copy the link](images/copy-par-1.png " ")
 
 9. Click **Close**.
 

@@ -37,11 +37,14 @@ A common usage of Block Volume is adding storage capacity to an Oracle Cloud Inf
      - **Name:** Sandbox-BV
      - **Compartment:** Sandbox
      - **Availability Domain:** It must be the same as the AD you chose for your instance
-     - **Size**: Please choose **50 GB**
-     - **Backup Policy**: **Gold**
-
+     - **Size**: Select **Custom** and enter **50 GB**
     >**Note**: Size must be between **50 GB** and **32 TB**. You can choose in 1 GB increments within this range. The default is 1024 GB
 
+    ![Block Volume - fill the details](images/block-volume1-1.png " ")
+
+    **Backup Policy**: **Gold**
+
+    
      Quick recap on the block volume backup policies: There are three predefined backup policies: Bronze, Silver, and Gold. Each backup policy has a set backup frequency and retention period.
 
     - **Bronze Policy:** The bronze policy includes monthly incremental backups, run on the first day of the month. These backups are retained for twelve months. This policy also includes a full backup, run yearly on January 1st. Full backups are retained for five years.
@@ -50,12 +53,12 @@ A common usage of Block Volume is adding storage capacity to an Oracle Cloud Inf
 
     - **Gold Policy**: The gold policy includes daily incremental backups. These backups are retained for seven days. This policy also includes weekly incremental backups that run on Sunday and are retained for four weeks. Also includes monthly incremental backups, run on the first day of the month, retained for twelve months, and a full backup, run yearly on January 1st. Full backups are retained for five years.
 
-     ![Block Volume - fill the details](images/block-volume1.png " ")
+     ![Block Volume - policy and replication](images/block-volume3.png " ")
 
 3. Leave the encryption and tags options as their default values and click **Create Block Volume**. The volume will be ready to attach once its icon no longer lists it as **PROVISIONING** in the volume list.
 
   
-   ![Block Volume is available](images/available1.png " ")
+   ![Block Volume is available](images/available1-1.png " ")
    
   
 ## Task 2: Attach a Block Volume to an Instance
@@ -69,7 +72,7 @@ A common usage of Block Volume is adding storage capacity to an Oracle Cloud Inf
 2. Go to the **Resources** Menu, click on **Attached instances**.  Then click **Attach to Instance**, and navigate to the VM instance you created before.
 
     
-    ![Attached block volumes](images/attached-bv1.png " ")
+    ![Attached block volumes](images/attached-bv1-1.png " ")
    
  
 
@@ -82,18 +85,18 @@ A common usage of Block Volume is adding storage capacity to an Oracle Cloud Inf
      - Click **Attach**
 
   
-   ![Volume Details](images/attach-bv2.png " ")
+   ![Volume Details](images/attach-bv2-1.png " ")
 
 4. Once the volume is attached, you can click on the ellipsis and then click **iSCSI commands and information**.
 
     
-    ![iSCSI commands](images/command1.png " ")
+    ![iSCSI commands](images/command1-1.png " ")
     
     
 5. Connect to the instance through SSH and **run the iSCSI Connect Commands**. 
     Click **Copy** to copy all connect commands. Run all these commands by pasting them in the cloud shell:
 
-    ![ISCSI Commands](images/iscsi-commands1.png " ")
+    ![ISCSI Commands](images/iscsi-commands1-1.png " ")
 
 6. Once the disk is attached, you can run the following commands to format the disk and mount it.
      ```
